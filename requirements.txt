@@ -1,0 +1,5 @@
+torch>=2.5.1
+numpy==1.23.5
+scipy==1.15.3
+smplx==0.1.28
+numba==0.68.0
